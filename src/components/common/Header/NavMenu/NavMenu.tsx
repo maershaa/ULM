@@ -16,7 +16,7 @@ const NavMenu = ({ handleClick }: NavMenuProps) => {
     { to: '/', translationKey: 'main' },
     { to: '/products', translationKey: 'products' },
     { to: '/contacts', translationKey: 'contacts' },
-  ];
+  ] as const;
 
   return (
     <NavWrapper>
@@ -28,7 +28,7 @@ const NavMenu = ({ handleClick }: NavMenuProps) => {
             className={location.pathname === link.to ? 'active' : ''}
             onClick={handleClick}
           >
-            {t(`navLinks.${link.translationKey}` as any)}
+            {t(`navLinks.${link.translationKey}`)}
           </StyledLink>
         ))}
       </Navigation>
