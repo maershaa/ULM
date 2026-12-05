@@ -1,0 +1,63 @@
+name: "✨ Feature request"
+description: Track an idea or improvement for my project
+title: "✨ [Feature]: "
+labels: ["enhancement"]
+assignees:
+  - maershaa
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What do I want to add or improve?
+      placeholder: Short and clear description of the feature...
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / motivation
+      description: Why do I need this? What is annoying or missing right now?
+      placeholder: Right now I can't... / It's inconvenient that...
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How should it work?
+      placeholder: I would like it to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other ways to solve this, and why I did not choose them
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Definition of done
+      description: When can I close this issue?
+      value: |
+        - [ ] 
+        - [ ] 
+        - [ ] 
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - Low (nice to have)
+        - Medium
+        - High (blocks other work)
+      default: 1
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Links, mockups, related issues, technical thoughts
