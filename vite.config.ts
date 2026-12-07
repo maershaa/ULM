@@ -21,5 +21,5 @@ export default defineConfig({
       assets: '/src/assets',
     },
   },
-  base: '/ULM', // сайт деплоится в подпапку /ulm — важно, это же значение использует import.meta.env.BASE_URL в i18n.ts
+  base: '/ULM/', // сайт деплоится в подпапку /ulm — важно, это же значение использует import.meta.env.BASE_URL в i18n.ts
 });
