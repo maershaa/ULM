@@ -38,7 +38,7 @@ i18n
       // Например:
       // /locales/uk/main.json
       // /locales/en/products.json
-      loadPath: `${import.meta.env.BASE_URL}/locales/{{lng}}/{{ns}}.json`,
+      loadPath: `${import.meta.env.BASE_URL}locales/{{lng}}/{{ns}}.json`,
     },
 
     detection: {

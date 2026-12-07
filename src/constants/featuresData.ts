@@ -1,7 +1,7 @@
 import images from '@/assets/images/Featutes/featuresImg';
 import { FeaturesList } from '@/types/index';
 
-export const featuresData:FeaturesList = [
+export const featuresData: FeaturesList = [
   {
     id: 'team',
     imageSrc: images.team,

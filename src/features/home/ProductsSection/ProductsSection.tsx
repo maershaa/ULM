@@ -20,7 +20,7 @@ const ProductsSection = () => {
       <SectionDescription>{t('description')}</SectionDescription>
 
       <ProductsList>
-        {topProductsData.map((product) => (
+        {topProductsData.map(product => (
           <ProductsItem product={product} key={product.id} />
         ))}{' '}
       </ProductsList>

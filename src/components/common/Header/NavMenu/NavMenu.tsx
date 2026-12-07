@@ -21,7 +21,7 @@ const NavMenu = ({ handleClick }: NavMenuProps) => {
   return (
     <NavWrapper>
       <Navigation>
-        {links.map((link) => (
+        {links.map(link => (
           <StyledLink
             key={link.to}
             to={link.to}

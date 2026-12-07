@@ -43,7 +43,7 @@ const FeaturesModal = ({
 
   return (
     <ModalContainer onClick={handleBackdropClick}>
-      <ModalContent onClick={(e) => e.stopPropagation()}>
+      <ModalContent onClick={e => e.stopPropagation()}>
         <CloseButton aria-label="Close" onClick={onClose}>
           <IoClose />
         </CloseButton>

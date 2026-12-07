@@ -6,8 +6,8 @@ import 'normalize.css';
 const HomePage = lazy(() => import('@/pages/HomePage'));
 const ProductsPage = lazy(() => import('@/pages/ProductsPage'));
 const ContactsPage = lazy(() => import('@/pages/ContactsPage'));
-const PrivacyPolicyPage = lazy(() =>
-  import('@/pages/PrivacyPolicyPage/PrivacyPolicyPage')
+const PrivacyPolicyPage = lazy(
+  () => import('@/pages/PrivacyPolicyPage/PrivacyPolicyPage')
 );
 const ErrorPage = lazy(() => import('@/pages/ErrorPage/ErrorPage'));
 

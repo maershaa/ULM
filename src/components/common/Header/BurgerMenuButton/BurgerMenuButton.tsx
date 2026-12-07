@@ -12,7 +12,7 @@ const BurgerMenuButton = ({
   setIsOpenMenu,
 }: BurgerMenuButtonProps) => {
   const toggleBurgerMenu = () => {
-    setIsOpenMenu((isMenuOpen) => !isMenuOpen);
+    setIsOpenMenu(isMenuOpen => !isMenuOpen);
   };
 
   return (

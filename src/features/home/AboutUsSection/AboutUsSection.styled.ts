@@ -13,7 +13,7 @@ export const SectionWrapper = styled.section`
 `;
 
 export const Block = styled.div<BlockProps>`
-  background-image: url(${(props) => props.$bgImageAboutUsPage});
+  background-image: url(${props => props.$bgImageAboutUsPage});
   background-size: cover;
   background-repeat: no-repeat;
   background-color: ${({ theme }) => theme.colors.textInverse};

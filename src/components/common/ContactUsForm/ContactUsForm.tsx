@@ -40,17 +40,17 @@ const ContactUsForm = () => {
   // Схема валидации формы с использованием Yup
   const ContactSchema = Yup.object().shape({
     name: Yup.string()
-      .transform((value) => value?.trim())
+      .transform(value => value?.trim())
       .required(t('contactUsForm.nameError')),
     phone: Yup.string()
-      .transform((value) => value?.replace(/[\s-]/g, ''))
+      .transform(value => value?.replace(/[\s-]/g, ''))
       .matches(/^\+?\d{10,14}$/, t('contactUsForm.telFormatError'))
       .required(t('contactUsForm.telError')),
     email: Yup.string()
-      .transform((value) => value?.trim())
+      .transform(value => value?.trim())
       .email(t('contactUsForm.emailError')),
     message: Yup.string()
-      .transform((value) => value?.trim())
+      .transform(value => value?.trim())
       .min(10, t('contactUsForm.messageTooShort'))
       .required(t('contactUsForm.messageError')),
   });
@@ -70,7 +70,7 @@ const ContactUsForm = () => {
         toast.success(t('contactUsForm.successToast'));
         actions.resetForm(); // Очистка формы после успешной отправки
       },
-      (error) => {
+      error => {
         console.error('EmailJS error:', error);
         toast.error(t('contactUsForm.errorToast'));
       }
@@ -122,7 +122,7 @@ const ContactUsForm = () => {
                 name="phone"
                 placeholder={t('contactUsForm.telPlaceholder')}
                 value={values.phone}
-                onChange={(e) =>
+                onChange={e =>
                   setFieldValue('phone', sanitizePhoneInput(e.target.value))
                 }
                 onBlur={handleBlur}

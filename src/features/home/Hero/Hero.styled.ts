@@ -23,7 +23,7 @@ export const HeroContainer = styled.div<HeroContainerProps>`
       rgba(3, 37, 65, 0.9) 0%,
       rgba(3, 37, 65, 0) 100%
     ),
-    url(${(props) => props.$heroImageTablet});
+    url(${props => props.$heroImageTablet});
 
   @media (min-width: ${({ theme }) => theme.breakpoints.mobileLg}) {
     background-size: cover;
@@ -34,7 +34,7 @@ export const HeroContainer = styled.div<HeroContainerProps>`
         rgba(3, 37, 65, 0.9) 0%,
         rgba(3, 37, 65, 0) 100%
       ),
-      url(${(props) => props.$heroImageMobile});
+      url(${props => props.$heroImageMobile});
   }
 
   @media (min-width: ${({ theme }) => theme.breakpoints.tablet}) {
@@ -46,7 +46,7 @@ export const HeroContainer = styled.div<HeroContainerProps>`
         rgba(3, 37, 65, 0.9) 0%,
         rgba(3, 37, 65, 0) 100%
       ),
-      url(${(props) => props.$heroImage});
+      url(${props => props.$heroImage});
   }
 
   @media (min-width: ${({ theme }) => theme.breakpoints.desktop}) {
