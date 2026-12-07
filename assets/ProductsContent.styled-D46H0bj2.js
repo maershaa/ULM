@@ -1,4 +1,4 @@
-import{s as e,L as i}from"./index-DTZN8UJf.js";const a=e.section`
+import{s as e,L as i}from"./index-6Op9qo4z.js";const a=e.section`
   display: flex;
   justify-content: center;
   align-items: center;

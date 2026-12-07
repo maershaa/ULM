@@ -1,4 +1,4 @@
-import{s as e,u as n,j as o,p as a}from"./index-DTZN8UJf.js";import{T as c}from"./Title-DSuJQ1Io.js";const l=e.div`
+import{s as e,u as n,j as o,p as a}from"./index-6Op9qo4z.js";import{T as c}from"./Title-aFBkR1SY.js";const l=e.div`
   max-width: 760px;
   margin: 0 auto;
   padding: 40px 20px 60px;
