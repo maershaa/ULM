@@ -12,13 +12,6 @@ export default defineConfig({
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'), // главный алиас проекта, соответствует "paths": { "@/*": ["src/*"] } в tsconfig.json
-
-      // дополнительные алиасы — используются реже, но должны быть согласованы с tsconfig,
-      // иначе TS будет ругаться на пути, которые Vite резолвит, а TS — нет
-      src: '/src',
-      components: '/src/components',
-      pages: '/src/pages',
-      assets: '/src/assets',
     },
   },
   base: process.env.BASE_PATH ?? '/', // на домене '/', на GitHub Pages '/ULM/'
