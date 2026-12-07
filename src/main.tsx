@@ -15,7 +15,7 @@ if (!root) {
 
 createRoot(root).render(
   <StrictMode>
-    <BrowserRouter basename="/ulm">
+    <BrowserRouter basename="/ULM">
       <ThemeProvider>
         <App />
       </ThemeProvider>
