@@ -1,27 +1,47 @@
-# ЮЖЛИТОГРАФМЕТАЛЛ (ULM) — Корпоративный сайт производителя металлической упаковки
+# Yuzhlitografmetall (ULM) — Corporate Website
 
-## О проекте
+🇬🇧 English · [🇷🇺 Русский](./README.ru.md)
 
-B2B-сайт компании **ТОВ «Южлитографметалл» (ULM)** — производителя металлической
-упаковки. Презентует продукцию и направления деятельности компании, помогает
-получать заявки от корпоративных клиентов.
+B2B corporate website of **LLC "Yuzhlitografmetall" (ULM)**, a metal packaging
+manufacturer. The site presents the company and its products and collects
+inquiries from corporate customers.
 
-**Целевая аудитория:** производители консервной продукции, пищевые предприятия,
-корпоративные и оптовые заказчики.
+<p align="center">
 
-**Задачи сайта:** презентация компании, демонстрация продукции, приём заявок
-через форму обратной связи, повышение доверия клиентов, мультиязычность (UA/EN).
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white)
+![Styled Components](https://img.shields.io/badge/Styled--Components-6-DB7093?logo=styled-components&logoColor=white)
+![React Router](https://img.shields.io/badge/React%20Router-v6-CA4245?logo=react-router&logoColor=white)
+![i18next](https://img.shields.io/badge/i18next-UA%20%2F%20EN-26A69A?logo=i18next&logoColor=white)
+![Formik](https://img.shields.io/badge/Formik-2-2563EB)
+![Yup](https://img.shields.io/badge/Yup-1-4B5563)
+![EmailJS](https://img.shields.io/badge/EmailJS-no%20backend-FF7F00)
+![ESLint](https://img.shields.io/badge/ESLint-10-4B32C3?logo=eslint&logoColor=white)
+![Prettier](https://img.shields.io/badge/Prettier-3-F7B93E?logo=prettier&logoColor=black)
 
-## Стиль оформления
+</p>
 
-**Industrial Modern** — современный промышленный минимализм. Визуальные
-ассоциации: металл, надёжность, производство, точность, европейский B2B.
+<p align="center">
+  <a href="https://maershaa.github.io/ULM/"><b>🚀 Live Demo</b></a>
+</p>
 
-- Шрифт: **Lora**
-- Иконки: `react-icons`
-- Подход к вёрстке: mobile-first
+**Target audience:** canned-food producers, food-industry companies, corporate
+and wholesale buyers.
 
-Breakpoints:
+**Goals:** company presentation, product showcase, lead collection through a
+contact form, building customer trust, bilingual interface (UA/EN).
+
+## Design
+
+**Industrial Modern** — contemporary industrial minimalism. Visual associations:
+metal, reliability, manufacturing, precision, European B2B.
+
+- Fonts: **Lora**, **Manrope** (Google Fonts)
+- Icons: `react-icons`
+- Approach: mobile-first
+
+Breakpoints (px):
 
 ```js
 mobile: 375;
@@ -33,96 +53,97 @@ desktopLg: 1280;
 wide: 1800;
 ```
 
-## Технологии
+## Tech Stack
 
 **Frontend**
 
 - [React 19](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/)
-- [Vite](https://vitejs.dev/) — сборка и dev-сервер
-- [React Router v6](https://reactrouter.com/) — маршрутизация
-- [Styled Components](https://styled-components.com/) — стилизация (отдельные
-  `.styled.ts` файлы на компонент)
-- [i18next](https://www.i18next.com/) / react-i18next — интернационализация
-  (UA/EN), переводы в `public/locales`
-- [Formik](https://formik.org/) + [Yup](https://github.com/jquense/yup) — формы
-  и валидация
-- [React Toastify](https://fkhadra.github.io/react-toastify/) — уведомления
-- [React Responsive](https://github.com/yocontra/react-responsive) — адаптивная
-  логика
-- [EmailJS](https://www.emailjs.com/) — отправка писем с формы обратной связи
-  напрямую из браузера, без собственного backend
+- [Vite](https://vitejs.dev/) — build tool and dev server
+- [React Router v6](https://reactrouter.com/) — routing
+- [Styled Components](https://styled-components.com/) — styling (a separate
+  `.styled.ts` file per component)
+- [i18next](https://www.i18next.com/) / react-i18next — internationalization
+  (UA/EN), translations in `public/locales`
+- [Formik](https://formik.org/) + [Yup](https://github.com/jquense/yup) — forms
+  and validation
+- [React Toastify](https://fkhadra.github.io/react-toastify/) — notifications
+- [React Responsive](https://github.com/yocontra/react-responsive) — responsive
+  logic
+- [EmailJS](https://www.emailjs.com/) — sends contact-form emails straight from
+  the browser, no custom backend required
 
-**Инструменты качества кода**
+**Code quality**
 
 - ESLint + Prettier
-- Husky + lint-staged — проверки перед коммитом
+- Husky + lint-staged — pre-commit checks
 
-**Принципы кода**
+**Code principles**
 
-- Функциональные компоненты и hooks, lazy loading
-- Alias `@` для импортов
-- Каждый компонент отвечает за одну задачу
-- Экспорт компонентов через `index.ts`
-- Accessibility: `aria-label`, семантический HTML, поддержка навигации с
-  клавиатуры
+- Function components and hooks, lazy-loaded pages
+- `@` alias for imports
+- One component, one responsibility
+- Components exported through `index.ts`
+- Accessibility: `aria-label`, semantic HTML, keyboard navigation
 
-## Структура проекта
+## Project Structure
 
 ```
 src/
-├── api/                   # Работа с внешними сервисами
-├── assets/                # Изображения, глобальные стили
+├── api/                   # External services
+├── assets/                # Images, global styles
 ├── components/
-│   ├── common/             # Составные блоки (форма, шапка, подвал)
-│   ├── layout/              # SharedLayout
-│   └── ui/                  # Атомарные UI-компоненты
-├── constants/             # Константы проекта
-├── context/               # React Context (тема оформления)
-├── features/              # Функциональные блоки по разделам
+│   ├── common/            # Composite blocks (form, header, footer)
+│   ├── layout/            # SharedLayout
+│   └── ui/                # Atomic UI components
+├── constants/             # Project constants
+├── context/               # React Context (theme)
+├── features/              # Feature blocks per section
 │   ├── contacts/
 │   ├── home/
 │   └── products/
-├── hooks/                 # Кастомные хуки
-├── pages/                 # Страницы (роуты)
-├── types/                 # Общие TypeScript-типы
+├── hooks/                 # Custom hooks
+├── pages/                 # Pages (routes)
+├── types/                 # Shared TypeScript types
 ├── App.tsx
 ├── i18n.ts
 └── main.tsx
 ```
 
-## Страницы
+## Pages
 
-| Страница          | Роут              | Содержание                                                                              |
-| ----------------- | ----------------- | --------------------------------------------------------------------------------------- |
-| HomePage          | `/`               | Hero, AboutUsSection, FeaturesSection (с модалкой карточек), Industries, продукция, CTA |
-| ProductsPage      | `/products`       | Каталог продукции                                                                       |
-| ContactsPage      | `/contacts`       | Контакты, форма обратной связи, карта                                                   |
-| PrivacyPolicyPage | `/privacy-policy` | Политика конфиденциальности (текст из `legal.json`)                                     |
-| ErrorPage         | `*`               | Страница 404                                                                            |
+| Page              | Route             | Content                                                                          |
+| ----------------- | ----------------- | -------------------------------------------------------------------------------- |
+| HomePage          | `/`               | Hero, About Us, Products preview, Features (card modal on screens ≥ 768 px), CTA |
+| ProductsPage      | `/products`       | Product catalog                                                                  |
+| ContactsPage      | `/contacts`       | Contact details, feedback form, map                                              |
+| PrivacyPolicyPage | `/privacy-policy` | Privacy policy (text from `legal.json`)                                          |
+| ErrorPage         | `*`               | 404 page                                                                         |
 
-## Реализованный функционал
+## Features
 
-- Мультиязычный интерфейс (UA/EN) через i18next
-- Переключение темы оформления (светлая/тёмная) —
-  `ThemeContext`/`ThemeProvider`, `data-theme` на `<html>`, сохранение в
-  `localStorage`, по умолчанию читает `prefers-color-scheme`
-- Форма обратной связи с валидацией (Yup), honeypot-защитой от спам-ботов и
-  отправкой писем через EmailJS напрямую из браузера — без собственного
-  backend-сервера
-- Полностью адаптивная вёрстка (mobile-first)
-- Страница политики конфиденциальности
+- Multilingual UI (UA/EN) via i18next; the chosen language is stored in
+  `localStorage`, Ukrainian is the fallback
+- Light/dark theme — `ThemeContext`/`ThemeProvider`, `data-theme` attribute on
+  `<html>`, choice saved in `localStorage`; dark theme is the default
+- Contact form with Yup validation, honeypot spam protection, and email delivery
+  via EmailJS directly from the browser (no backend)
+- Fully responsive, mobile-first layout
+- Lazy-loaded routes
+- Privacy policy page
 
-## Запуск проекта
+## Getting Started
 
-### Установка зависимостей
+**Requirements:** Node.js 20.19+ (developed on Node 24) and npm.
+
+### Install
 
 ```bash
 npm install
 ```
 
-### Переменные окружения
+### Environment variables
 
-Скопируйте `.env.example` в `.env` и заполните реальными значениями:
+Copy `.env.example` to `.env` and fill in real values:
 
 ```bash
 VITE_EMAILJS_SERVICE_ID=service_xxxxxxx
@@ -130,36 +151,42 @@ VITE_EMAILJS_TEMPLATE_ID=template_xxxxxxx
 VITE_EMAILJS_PUBLIC_KEY=xxxxxxxxxxxxxxx
 ```
 
-Ключи берутся в личном кабинете [emailjs.com](https://www.emailjs.com/) → Email
-Services / Email Templates / Account → General.
+Keys are available in your [emailjs.com](https://www.emailjs.com/) dashboard →
+Email Services / Email Templates / Account → General.
 
-⚠️ Значения `VITE_*` "запекаются" в сборку на этапе `npm run build` — перед
-продакшен-сборкой убедитесь, что в `.env` стоят актуальные боевые ключи.
+⚠️ `VITE_*` values are embedded into the bundle at `npm run build` time. Make
+sure `.env` contains the production keys before building for production. These
+values end up in public JavaScript, so restrict the EmailJS public key by
+allowed domains in the EmailJS dashboard.
 
-### Команды
+### Scripts
 
 ```bash
-npm run dev       # разработка
-npm run build     # продакшен-сборка → dist/
-npm run preview   # локальный просмотр сборки
-npm run lint       # линтинг
-npm run format    # форматирование
+npm run dev       # development server
+npm run build     # production build → dist/
+npm run preview   # preview the production build locally
+npm run lint      # lint
+npm run format    # format ./src with Prettier
 ```
 
-## Деплой
+## Deployment
 
-Сайт собирается в статические файлы (`dist/`) — подходит для любого хостинга без
-Node.js, включая обычный shared-хостинг с cPanel.
+The site builds to static files (`dist/`) and works on any hosting without
+Node.js, including regular cPanel shared hosting.
 
-На данный момент: автодеплой на GitHub Pages из ветки `main`. Планируется
-перенос на собственный домен `ulm.com.ua` (хостинг cPanel/ProHosting, DNS уже
-доступен заказчику).
+**Current:** auto-deploy to GitHub Pages from the `main` branch (the app is
+served from the `/ULM/` sub-path, set by `base` in `vite.config.ts`).
 
-Корпоративная почта (`info@ulm.com.ua`) работает через cPanel и подключена как
-SMTP-сервис в EmailJS для приёма заявок с формы.
+**Planned:** migration to the custom domain `ulm.com.ua` (cPanel / ProHosting).
+When serving from the domain root, set `base: '/'` in `vite.config.ts` and add
+an SPA fallback rule (`.htaccess`) so direct links such as `/products` work.
 
-## Юридическая информация
+The corporate mailbox (`info@ulm.com.ua`) runs on cPanel and is connected to
+EmailJS as an SMTP service to receive form submissions.
 
-Текст политики конфиденциальности хранится в переводах (`legal.json`, UA/EN) и
-выводится на `/privacy-policy`. Актуальность текста стоит перепроверять при
-каждом изменении стека или добавлении новых сторонних сервисов на сайт.
+## Legal
+
+The privacy policy text lives in the translation files (`legal.json`, UA/EN) and
+is rendered at `/privacy-policy`. Re-check it whenever the stack changes or a
+new third-party service is added (currently: EmailJS for form delivery;
+`localStorage` for language and theme).

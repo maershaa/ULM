@@ -3,7 +3,6 @@ import { Formik, FormikHelpers } from 'formik';
 import * as Yup from 'yup';
 import { ToastContainer, toast } from 'react-toastify';
 import { FormErrorText } from '@/components';
-import 'react-toastify/dist/ReactToastify.css';
 import emailjs, { SERVICE_ID, TEMPLATE_ID } from './emailjs';
 
 import {
@@ -44,7 +43,7 @@ const ContactUsForm = () => {
       .transform((value) => value?.trim())
       .required(t('contactUsForm.nameError')),
     phone: Yup.string()
-      .transform((value) => value?.trim())
+      .transform((value) => value?.replace(/[\s-]/g, ''))
       .matches(/^\+?\d{10,14}$/, t('contactUsForm.telFormatError'))
       .required(t('contactUsForm.telError')),
     email: Yup.string()
