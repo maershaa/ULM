@@ -12,7 +12,6 @@ export type ProductId =
   | 'lid-83-4'
   | 'lid-99'
   | 'trench-candle-cans'
-  | 'brush-ferrules'
   | 'metal-trays';
 
 export interface Product {

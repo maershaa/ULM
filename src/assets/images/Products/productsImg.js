@@ -11,12 +11,10 @@ import lid_83_4 from './lid-83-4.webp';
 import lid_99 from './lid-99.webp';
 
 import metal_trays from './metal_trays.webp';
-import paintBrush from './paintBrush.webp';
 import trenchCandles from './trenchCandles.webp';
 
 const images = {
   metal_trays,
-  paintBrush,
   trenchCandles,
 
   can_1,

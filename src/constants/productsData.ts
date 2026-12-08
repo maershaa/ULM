@@ -50,8 +50,4 @@ export const productsData: ProductsList = [
     id: 'trench-candle-cans',
     imageSrc: images.trenchCandles,
   },
-  {
-    id: 'brush-ferrules',
-    imageSrc: images.paintBrush,
-  },
 ];
